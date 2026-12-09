@@ -11,230 +11,230 @@
 "ashby-cerebras": {
 "count": 113,
 "fails": 0,
-"last_ok": 1796846429
+"last_ok": 1796847321
 },
 "ashby-miovision": {
 "count": 16,
 "fails": 0,
-"last_ok": 1796846429
+"last_ok": 1796847321
 },
 "bamboohr-avidbots": {
 "count": 6,
 "fails": 0,
-"last_ok": 1796846429
+"last_ok": 1796847321
 },
 "bamboohr-interaxon-muse-": {
 "count": 1,
 "fails": 0,
-"last_ok": 1796846429
+"last_ok": 1796847321
 },
 "bamboohr-perimeter-medical-imaging": {
 "count": 9,
 "fails": 0,
-"last_ok": 1796846429
+"last_ok": 1796847321
 },
 "bamboohr-voltera": {
 "count": 3,
 "fails": 0,
-"last_ok": 1796846429
+"last_ok": 1796847321
 },
 "eightfold-qualcomm": {
 "count": 93,
-"fails": 2,
-"last_ok": 1796844626
+"fails": 0,
+"last_ok": 1796847321
 },
 "greenhouse-geotab": {
 "count": 48,
 "fails": 0,
-"last_ok": 1796846429
+"last_ok": 1796847321
 },
 "greenhouse-lightmatter": {
 "count": 85,
 "fails": 0,
-"last_ok": 1796846429
+"last_ok": 1796847321
 },
 "greenhouse-tenstorrent": {
 "count": 144,
 "fails": 0,
-"last_ok": 1796846429
+"last_ok": 1796847321
 },
 "jazzhr-intellijoint-surgical": {
 "count": 5,
 "fails": 0,
-"last_ok": 1796846429
+"last_ok": 1796847321
 },
 "jazzhr-myant": {
 "count": 13,
 "fails": 0,
-"last_ok": 1796846429
+"last_ok": 1796847321
 },
 "jibe-amd": {
 "count": 67,
 "fails": 0,
-"last_ok": 1796846429
+"last_ok": 1796847321
 },
 "lever-kepler-communications": {
 "count": 16,
 "fails": 0,
-"last_ok": 1796846429
+"last_ok": 1796847321
 },
 "pagelinks-evertz": {
 "count": 118,
 "fails": 0,
-"last_ok": 1796846429
+"last_ok": 1796847321
 },
 "pagelinks-moleculight": {
 "count": 62,
-"fails": 1,
-"last_ok": 1796845522
+"fails": 0,
+"last_ok": 1796847321
 },
 "pagelinks-profound-medical": {
-"fails": 5093
+"fails": 5094
 },
 "pagelinks-starfish-medical": {
 "count": 32,
 "fails": 0,
-"last_ok": 1796846429
+"last_ok": 1796847321
 },
 "pagelinks-venus-concept": {
 "count": 0,
 "fails": 0,
-"last_ok": 1796846429
+"last_ok": 1796847321
 },
 "sf_rss-ats-corporation": {
 "count": 40,
 "fails": 0,
-"last_ok": 1796846429
+"last_ok": 1796847321
 },
 "sf_rss-celestica": {
 "count": 60,
 "fails": 0,
-"last_ok": 1796846429
+"last_ok": 1796847321
 },
 "sf_rss-northern-digital-ndi-": {
 "count": 13,
 "fails": 0,
-"last_ok": 1796846429
+"last_ok": 1796847321
 },
 "sf_rss-olympus": {
 "count": 20,
 "fails": 0,
-"last_ok": 1796846429
+"last_ok": 1796847321
 },
 "smartrecruiters-cloud-dx": {
 "count": 1,
 "fails": 0,
-"last_ok": 1796846429
+"last_ok": 1796847321
 },
 "workday-abbott": {
 "count": 3,
-"fails": 10,
+"fails": 11,
 "last_ok": 1796838320
 },
 "workday-altera": {
 "count": 7,
-"fails": 22,
-"last_ok": 1796827528
+"fails": 0,
+"last_ok": 1796847321
 },
 "workday-baxter": {
-"count": 15,
-"fails": 24,
-"last_ok": 1796825724
+"count": 13,
+"fails": 0,
+"last_ok": 1796847321
 },
 "workday-bd": {
 "count": 1,
-"fails": 22,
-"last_ok": 1796827528
+"fails": 0,
+"last_ok": 1796847321
 },
 "workday-blackberry-qnx": {
 "count": 8,
-"fails": 37,
+"fails": 38,
 "last_ok": 1796814034
 },
 "workday-clearpath-otto-rockwell-": {
 "count": 16,
-"fails": 44,
+"fails": 45,
 "last_ok": 1796807722
 },
 "workday-danaher-sciex-beckman-leica-": {
-"count": 35,
-"fails": 22,
-"last_ok": 1796827528
+"count": 36,
+"fails": 0,
+"last_ok": 1796847321
 },
 "workday-ecobee-generac-": {
 "count": 26,
-"fails": 17,
+"fails": 18,
 "last_ok": 1796832034
 },
 "workday-ge-healthcare": {
-"count": 6,
-"fails": 10,
-"last_ok": 1796838320
+"count": 7,
+"fails": 0,
+"last_ok": 1796847321
 },
 "workday-gm-canadian-technical-centre": {
 "count": 28,
-"fails": 37,
+"fails": 38,
 "last_ok": 1796814034
 },
 "workday-intel": {
 "count": 14,
-"fails": 44,
+"fails": 45,
 "last_ok": 1796807722
 },
 "workday-johnson-johnson-medtech": {
 "count": 19,
-"fails": 10,
-"last_ok": 1796838320
+"fails": 0,
+"last_ok": 1796847321
 },
 "workday-magna": {
 "count": 40,
-"fails": 99,
+"fails": 100,
 "last_ok": 1796759733
 },
 "workday-marvell": {
 "count": 19,
-"fails": 22,
+"fails": 23,
 "last_ok": 1796827528
 },
 "workday-medtronic": {
 "count": 9,
-"fails": 45,
-"last_ok": 1796806832
+"fails": 0,
+"last_ok": 1796847321
 },
 "workday-philips": {
 "count": 9,
-"fails": 322,
+"fails": 323,
 "last_ok": 1796562922
 },
 "workday-siemens-healthineers-varian": {
 "count": 18,
-"fails": 37,
+"fails": 38,
 "last_ok": 1796814034
 },
 "workday-standard-biotools": {
 "count": 0,
-"fails": 10,
-"last_ok": 1796838320
+"fails": 0,
+"last_ok": 1796847321
 },
 "workday-stryker": {
 "count": 10,
-"fails": 22,
+"fails": 23,
 "last_ok": 1796827528
 },
 "workday-teledyne-dalsa-flir-": {
 "count": 28,
-"fails": 71,
+"fails": 72,
 "last_ok": 1796784322
 },
 "workday-thales-canada": {
 "count": 1,
-"fails": 26,
+"fails": 27,
 "last_ok": 1796823920
 },
 "workday-thermo-fisher": {
 "count": 36,
-"fails": 12,
-"last_ok": 1796836524
+"fails": 0,
+"last_ok": 1796847321
 }
 },
 "seeded_sources": [
@@ -1870,6 +1870,7 @@
 "workday-danaher-sciex-beckman-leica-:R1323652": 1796716404.0898528,
 "workday-danaher-sciex-beckman-leica-:R1323671": 1796253320.9587884,
 "workday-danaher-sciex-beckman-leica-:R1323746": 1796716404.0898528,
+"workday-danaher-sciex-beckman-leica-:R1324070": 1796847321.0388186,
 "workday-ecobee-generac-:JR11909": 1792375197.1781998,
 "workday-ecobee-generac-:JR12349": 1792375197.1781998,
 "workday-ecobee-generac-:JR12482": 1792375197.1781998,
@@ -1936,6 +1937,7 @@
 "workday-ge-healthcare:R4050142": 1796312722.3792412,
 "workday-ge-healthcare:R4050289": 1796087723.7160003,
 "workday-ge-healthcare:R4050601": 1796789724.592922,
+"workday-ge-healthcare:R4050678": 1796847321.0388186,
 "workday-gm-canadian-technical-centre:JR-202608282": 1792375197.1781998,
 "workday-gm-canadian-technical-centre:JR-202608554": 1792375197.1781998,
 "workday-gm-canadian-technical-centre:JR-202612549": 1792375197.1781998,
