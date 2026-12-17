@@ -10,229 +10,229 @@
 "ashby-cerebras": {
 "count": 113,
 "fails": 0,
-"last_ok": 1797525030
+"last_ok": 1797525925
 },
 "ashby-miovision": {
 "count": 13,
 "fails": 0,
-"last_ok": 1797525030
+"last_ok": 1797525925
 },
 "bamboohr-avidbots": {
 "count": 6,
 "fails": 0,
-"last_ok": 1797525030
+"last_ok": 1797525925
 },
 "bamboohr-interaxon-muse-": {
 "count": 0,
 "fails": 0,
-"last_ok": 1797525030
+"last_ok": 1797525925
 },
 "bamboohr-perimeter-medical-imaging": {
 "count": 9,
 "fails": 0,
-"last_ok": 1797525030
+"last_ok": 1797525925
 },
 "bamboohr-voltera": {
 "count": 3,
 "fails": 0,
-"last_ok": 1797525030
+"last_ok": 1797525925
 },
 "eightfold-qualcomm": {
 "count": 92,
-"fails": 1,
-"last_ok": 1797524125
+"fails": 0,
+"last_ok": 1797525925
 },
 "greenhouse-geotab": {
 "count": 56,
 "fails": 0,
-"last_ok": 1797525030
+"last_ok": 1797525925
 },
 "greenhouse-lightmatter": {
 "count": 85,
 "fails": 0,
-"last_ok": 1797525030
+"last_ok": 1797525925
 },
 "greenhouse-tenstorrent": {
 "count": 142,
 "fails": 0,
-"last_ok": 1797525030
+"last_ok": 1797525925
 },
 "jazzhr-intellijoint-surgical": {
 "count": 3,
 "fails": 0,
-"last_ok": 1797525030
+"last_ok": 1797525925
 },
 "jazzhr-myant": {
 "count": 15,
 "fails": 0,
-"last_ok": 1797525030
+"last_ok": 1797525925
 },
 "jibe-amd": {
 "count": 68,
-"fails": 2,
+"fails": 3,
 "last_ok": 1797523235
 },
 "lever-kepler-communications": {
 "count": 17,
 "fails": 0,
-"last_ok": 1797525030
+"last_ok": 1797525925
 },
 "pagelinks-evertz": {
 "count": 117,
 "fails": 0,
-"last_ok": 1797525030
+"last_ok": 1797525925
 },
 "pagelinks-moleculight": {
-"count": 62,
+"count": 37,
 "fails": 0,
-"last_ok": 1797525030
+"last_ok": 1797525925
 },
 "pagelinks-profound-medical": {
-"fails": 5860
+"fails": 5861
 },
 "pagelinks-starfish-medical": {
 "count": 32,
 "fails": 0,
-"last_ok": 1797525030
+"last_ok": 1797525925
 },
 "pagelinks-venus-concept": {
 "count": 0,
 "fails": 0,
-"last_ok": 1797525030
+"last_ok": 1797525925
 },
 "sf_rss-ats-corporation": {
 "count": 40,
 "fails": 0,
-"last_ok": 1797525030
+"last_ok": 1797525925
 },
 "sf_rss-celestica": {
 "count": 60,
 "fails": 0,
-"last_ok": 1797525030
+"last_ok": 1797525925
 },
 "sf_rss-northern-digital-ndi-": {
 "count": 13,
 "fails": 0,
-"last_ok": 1797525030
+"last_ok": 1797525925
 },
 "sf_rss-olympus": {
 "count": 20,
 "fails": 0,
-"last_ok": 1797525030
+"last_ok": 1797525925
 },
 "smartrecruiters-cloud-dx": {
 "count": 1,
 "fails": 0,
-"last_ok": 1797525030
+"last_ok": 1797525925
 },
 "workday-abbott": {
 "count": 9,
-"fails": 1,
+"fails": 2,
 "last_ok": 1797524125
 },
 "workday-altera": {
 "count": 9,
-"fails": 0,
+"fails": 1,
 "last_ok": 1797525030
 },
 "workday-baxter": {
 "count": 13,
-"fails": 9,
+"fails": 10,
 "last_ok": 1797516927
 },
 "workday-bd": {
 "count": 1,
-"fails": 9,
+"fails": 10,
 "last_ok": 1797516927
 },
 "workday-blackberry-qnx": {
 "count": 13,
-"fails": 11,
+"fails": 12,
 "last_ok": 1797515123
 },
 "workday-clearpath-otto-rockwell-": {
 "count": 17,
-"fails": 41,
+"fails": 42,
 "last_ok": 1797489045
 },
 "workday-danaher-sciex-beckman-leica-": {
 "count": 34,
-"fails": 27,
+"fails": 28,
 "last_ok": 1797501632
 },
 "workday-ecobee-generac-": {
 "count": 23,
-"fails": 113,
+"fails": 114,
 "last_ok": 1797426921
 },
 "workday-ge-healthcare": {
 "count": 8,
-"fails": 1,
+"fails": 2,
 "last_ok": 1797524125
 },
 "workday-gm-canadian-technical-centre": {
 "count": 29,
-"fails": 113,
+"fails": 114,
 "last_ok": 1797426921
 },
 "workday-intel": {
 "count": 14,
-"fails": 41,
+"fails": 42,
 "last_ok": 1797489045
 },
 "workday-johnson-johnson-medtech": {
 "count": 15,
-"fails": 3,
+"fails": 4,
 "last_ok": 1797522327
 },
 "workday-magna": {
 "count": 40,
-"fails": 50,
+"fails": 51,
 "last_ok": 1797480921
 },
 "workday-marvell": {
 "count": 13,
-"fails": 30,
+"fails": 31,
 "last_ok": 1797498922
 },
 "workday-medtronic": {
 "count": 7,
-"fails": 27,
+"fails": 28,
 "last_ok": 1797501632
 },
 "workday-philips": {
 "count": 10,
-"fails": 176,
+"fails": 177,
 "last_ok": 1797371121
 },
 "workday-siemens-healthineers-varian": {
 "count": 16,
-"fails": 89,
+"fails": 90,
 "last_ok": 1797447631
 },
 "workday-standard-biotools": {
 "count": 0,
-"fails": 3,
+"fails": 4,
 "last_ok": 1797522327
 },
 "workday-stryker": {
 "count": 9,
-"fails": 27,
+"fails": 28,
 "last_ok": 1797501632
 },
 "workday-teledyne-dalsa-flir-": {
 "count": 30,
-"fails": 22,
+"fails": 23,
 "last_ok": 1797505237
 },
 "workday-thales-canada": {
 "count": 1,
-"fails": 5,
+"fails": 6,
 "last_ok": 1797520524
 },
 "workday-thermo-fisher": {
 "count": 26,
-"fails": 14,
+"fails": 15,
 "last_ok": 1797512443
 }
 },
@@ -1567,14 +1567,22 @@
 "pagelinks-moleculight:-1-647-362-4684": 1792375197.1781998,
 "pagelinks-moleculight:-1-877-818-4360": 1792375197.1781998,
 "pagelinks-moleculight:about-moleculight": 1792375197.1781998,
+"pagelinks-moleculight:about-the-website": 1797525925.3418348,
+"pagelinks-moleculight:about-us": 1797525925.3418348,
+"pagelinks-moleculight:accessibility": 1797525925.3418348,
 "pagelinks-moleculight:biofilm": 1792375197.1781998,
 "pagelinks-moleculight:careers": 1792375197.1781998,
+"pagelinks-moleculight:clinical-evidence-research": 1797525925.3418348,
 "pagelinks-moleculight:clinical-image-gallery-of-fluorescence-images": 1792375197.1781998,
 "pagelinks-moleculight:clinical-publications": 1792375197.1781998,
 "pagelinks-moleculight:clinical-research": 1792375197.1781998,
+"pagelinks-moleculight:clinical-research-trials": 1797525925.3418348,
 "pagelinks-moleculight:conferences-events": 1792375197.1781998,
 "pagelinks-moleculight:contact-moleculight": 1792375197.1781998,
+"pagelinks-moleculight:contact-us": 1797525925.3418348,
 "pagelinks-moleculight:continuing-medical-education": 1792375197.1781998,
+"pagelinks-moleculight:convergine": 1797525925.3418348,
+"pagelinks-moleculight:cookies-settings": 1797525925.3418348,
 "pagelinks-moleculight:cost-savings": 1792375197.1781998,
 "pagelinks-moleculight:customer-portal": 1792375197.1781998,
 "pagelinks-moleculight:darkdrape": 1792375197.1781998,
@@ -1584,10 +1592,15 @@
 "pagelinks-moleculight:digital-wound-area-measurement": 1792375197.1781998,
 "pagelinks-moleculight:distributors": 1792375197.1781998,
 "pagelinks-moleculight:elearning": 1792375197.1781998,
+"pagelinks-moleculight:emr-ehr-integration": 1797525925.3418348,
 "pagelinks-moleculight:emr-integration": 1792375197.1781998,
+"pagelinks-moleculight:events": 1797525925.3418348,
 "pagelinks-moleculight:fluorescence-imaging-technology": 1792375197.1781998,
 "pagelinks-moleculight:forward-your-cv": 1792375197.1781998,
 "pagelinks-moleculight:frequently-asked-questions-faq-": 1792375197.1781998,
+"pagelinks-moleculight:global-site": 1797525925.3418348,
+"pagelinks-moleculight:health-systems": 1797525925.3418348,
+"pagelinks-moleculight:healthcare-providers": 1797525925.3418348,
 "pagelinks-moleculight:how-does-fluorescence-imaging-work": 1792375197.1781998,
 "pagelinks-moleculight:i-x-sterile-surgical-sleeve": 1792375197.1781998,
 "pagelinks-moleculight:i-x-workflow": 1792375197.1781998,
@@ -1602,6 +1615,7 @@
 "pagelinks-moleculight:moleculight-careers": 1792375197.1781998,
 "pagelinks-moleculight:moleculight-conferences-events": 1792375197.1781998,
 "pagelinks-moleculight:moleculight-dx": 1792375197.1781998,
+"pagelinks-moleculight:moleculight-dx-": 1797525925.3418348,
 "pagelinks-moleculight:moleculight-dx-device": 1792375197.1781998,
 "pagelinks-moleculight:moleculight-executive-team": 1792375197.1781998,
 "pagelinks-moleculight:moleculight-i-x": 1792375197.1781998,
@@ -1609,18 +1623,28 @@
 "pagelinks-moleculight:moleculight-i-x-device": 1792375197.1781998,
 "pagelinks-moleculight:moleculight-posters": 1792375197.1781998,
 "pagelinks-moleculight:moleculight-press-releases": 1792375197.1781998,
+"pagelinks-moleculight:overview": 1797525925.3418348,
 "pagelinks-moleculight:patients": 1792375197.1781998,
+"pagelinks-moleculight:portal-login": 1797525925.3418348,
 "pagelinks-moleculight:press-releases": 1792375197.1781998,
 "pagelinks-moleculight:privacy-policy": 1792375197.1781998,
 "pagelinks-moleculight:publications": 1792375197.1781998,
 "pagelinks-moleculight:reimbursement": 1792375197.1781998,
+"pagelinks-moleculight:request-a-demo": 1797525925.3418348,
+"pagelinks-moleculight:resources": 1797525925.3418348,
+"pagelinks-moleculight:sitemap": 1797525925.3418348,
 "pagelinks-moleculight:software-privacy-policy": 1792375197.1781998,
 "pagelinks-moleculight:start-seeing-wounds-in-a-new-light-": 1792375197.1781998,
 "pagelinks-moleculight:telemedicine-solution": 1792375197.1781998,
 "pagelinks-moleculight:terms-of-use": 1792375197.1781998,
+"pagelinks-moleculight:thermal-imaging-module": 1797525925.3418348,
+"pagelinks-moleculight:thermal-module": 1797525925.3418348,
+"pagelinks-moleculight:training-support": 1797525925.3418348,
 "pagelinks-moleculight:video-master-series": 1792375197.1781998,
 "pagelinks-moleculight:webcast-recordings": 1792375197.1781998,
 "pagelinks-moleculight:webcasts": 1792375197.1781998,
+"pagelinks-moleculight:webinars": 1797525925.3418348,
+"pagelinks-moleculight:who-we-help": 1797525925.3418348,
 "pagelinks-moleculight:wound-care-video-master-series": 1792375197.1781998,
 "pagelinks-moleculight:woundstickers": 1792375197.1781998,
 "pagelinks-starfish-medical:1-877-822-3537": 1792377355.3770971,
